@@ -1,6 +1,6 @@
 {
   "name": "eslint-config-velis",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Velis eslint reusable config",
   "type": "module",
   "main": "eslint.config.mjs",
@@ -24,20 +24,23 @@
   },
   "peerDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.2.0",
-    "@typescript-eslint/eslint-plugin": "^8.67.0",
-    "@typescript-eslint/parser": "^8.67.0",
-    "eslint": "^10.4.0",
-    "eslint-config-prettier": "^10.1.8",
+    "@types/node": "^26.6.11",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-import-resolver-typescript": "^4.4.5",
-    "eslint-plugin-import-x": "^4.17.1",
-    "eslint-plugin-prettier": "^5.5.6",
-    "eslint-plugin-unicorn": "^73.0.0",
-    "eslint-plugin-vue": "^10.10.0",
-    "prettier": "^3.9.6",
-    "vue-eslint-parser": "^10.4.1"
+    "eslint-plugin-import-x": "^4.18.1",
+    "eslint-plugin-prettier": "^5.5.7",
+    "eslint-plugin-unicorn": "^80.0.0",
+    "eslint-plugin-vue": "^10.12.1",
+    "prettier": "^3.10.1",
+    "vue-eslint-parser": "^10.4.2"
   },
   "dependencies": {
-    "globals": "^17.12.0"
+    "globals": "^17.14.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
   }
 }
